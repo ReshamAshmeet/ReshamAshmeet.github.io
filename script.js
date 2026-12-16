@@ -128,8 +128,16 @@ document.addEventListener('DOMContentLoaded', () => {
     });
   }
 
-  // Reveal-on-scroll animation
-  const revealEls = document.querySelectorAll('.reveal');
+  // Reveal-on-scroll animation (also reveals items scrolled past on fast jumps)
+  const revealEls = Array.from(document.querySelectorAll('.reveal'));
+  const revealInOrAboveView = () => {
+    const triggerBottom = window.innerHeight * 0.96;
+    revealEls.forEach((el) => {
+      if (!el.classList.contains('visible') && el.getBoundingClientRect().top <= triggerBottom) {
+        el.classList.add('visible');
+      }
+    });
+  };
   if ('IntersectionObserver' in window) {
     const observer = new IntersectionObserver(
       (entries) => {
@@ -140,9 +148,11 @@ document.addEventListener('DOMContentLoaded', () => {
           }
         });
       },
-      { threshold: 0.08 }
+      { threshold: 0.05 }
     );
     revealEls.forEach((el) => observer.observe(el));
+    window.addEventListener('scroll', revealInOrAboveView, { passive: true });
+    revealInOrAboveView();
   } else {
     revealEls.forEach((el) => el.classList.add('visible'));
   }
