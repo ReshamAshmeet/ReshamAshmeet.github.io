@@ -452,7 +452,59 @@
             </div>
           </article>
 
-          <!-- Compact 2-column grid for remaining 4 projects -->
+          <!-- Featured Project 4: Skin & Wellness CMS -->
+          <article class="project-card project-featured reveal" data-categories="laravel">
+            <div class="project-top">
+              <div class="tag-row">
+                <span class="project-tag">Clinic Website, Booking &amp; Super Admin CMS &bull; Laravel 12</span>
+                <span class="status-badge status-active">26 PHPUnit Tests Passing</span>
+              </div>
+              <h3>Skin &amp; Wellness CMS</h3>
+              <p class="project-desc">
+                A modular <strong>Laravel 12 (PHP 8.2) &amp; MySQL</strong> CMS and client-booking platform featuring dynamic public pages (Home, Services, About, AJAX Load-More Gallery with Lightbox, Contact, Appointment Booking) and a Super Admin panel.
+              </p>
+            </div>
+            <div class="project-gallery">
+              <figure class="gallery-item">
+                <button type="button" class="gallery-trigger" data-full="images/skinwellness-hero.png" data-caption="Skin &amp; Wellness — Homepage Hero &amp; Navigation">
+                  <img src="images/skinwellness-hero.png" alt="Skin and Wellness homepage hero banner and sticky navigation" loading="lazy" />
+                  <span class="zoom-hint">Click to zoom</span>
+                </button>
+                <figcaption>Homepage Hero &amp; Navigation</figcaption>
+              </figure>
+              <figure class="gallery-item">
+                <button type="button" class="gallery-trigger" data-full="images/skinwellness-gallery.png" data-caption="Skin &amp; Wellness — AJAX Gallery &amp; Lookbook">
+                  <img src="images/skinwellness-gallery.png" alt="Skin and Wellness curated 3-column lookbook gallery" loading="lazy" />
+                  <span class="zoom-hint">Click to zoom</span>
+                </button>
+                <figcaption>Lookbook &amp; AJAX Gallery</figcaption>
+              </figure>
+              <figure class="gallery-item">
+                <button type="button" class="gallery-trigger" data-full="images/skinwellness-appointment.png" data-caption="Skin &amp; Wellness — Appointment Booking Flow">
+                  <img src="images/skinwellness-appointment.png" alt="Skin and Wellness split-panel appointment booking form" loading="lazy" />
+                  <span class="zoom-hint">Click to zoom</span>
+                </button>
+                <figcaption>Appointment Booking Flow</figcaption>
+              </figure>
+            </div>
+            <div class="project-body">
+              <h4>Scope &amp; Engineering Highlights</h4>
+              <ul>
+                <li>Unified AJAX CRUD controller (<code>ContentController</code>) managing 8 dynamic CMS modules (Hero Banners, Banners, Services, Testimonials, Galleries, Headers, Footers, Contact Page) without full-page reloads.</li>
+                <li>Centralized Media Library (<code>MediaController</code>) with pre-delete dependency/usage checking and automatic cleanup of dangling <code>settings</code> logo references.</li>
+                <li>Route-aware SEO &amp; Open Graph metadata manager injected via Blade <code>View::composer</code>, plus rate-limited contact and appointment request queues with live pending badges.</li>
+                <li>Custom <code>project:install</code> &amp; <code>project:export-demo-data</code> Artisan commands and <strong>26 passing PHPUnit tests (139 assertions)</strong> covering security, architecture, and frontend/admin workflows.</li>
+              </ul>
+              <div class="project-demonstrates">
+                <strong>What this demonstrates:</strong> Clean modular Laravel 12 architecture, security hardening (CSRF, throttling, URI validation, RBAC), media/SEO tooling, and automated test verification.
+              </div>
+              <div class="tech-pills">
+                <span>Laravel 12</span><span>PHP 8.2</span><span>MySQL</span><span>Blade</span><span>jQuery</span><span>AJAX</span><span>Swiper 11</span><span>Vite</span><span>PHPUnit</span>
+              </div>
+            </div>
+          </article>
+
+          <!-- Compact grid for remaining 3 projects -->
           <div class="projects-compact-grid">
             <!-- Project 4: UBStore -->
             <article class="project-card project-compact reveal" data-categories="laravel flutter">
@@ -494,27 +546,7 @@
               </div>
             </article>
 
-            <!-- Project 6: Skin & Wellness CMS -->
-            <article class="project-card project-compact reveal" data-categories="laravel">
-              <div class="project-top">
-                <span class="project-tag">Clinic Website, Booking &amp; Super Admin CMS &bull; Laravel 12</span>
-                <h3>Skin &amp; Wellness CMS</h3>
-                <p class="project-desc">
-                  Modular Laravel 12 (PHP 8.2) &amp; MySQL CMS and client-booking platform featuring dynamic public pages (Home, Services, About, AJAX Load-More Gallery with Lightbox, Contact, Appointment Booking) and a Super Admin panel.
-                </p>
-              </div>
-              <div class="project-body">
-                <ul>
-                  <li>Built a unified AJAX CRUD controller across 8 content modules plus a centralized Media Library with usage-tracking &amp; safe Settings cleanup.</li>
-                  <li>Implemented route-aware SEO/Open Graph manager, rate-limited lead/appointment queues, custom <code>project:install</code> Artisan commands, and 26 passing PHPUnit tests (139 assertions).</li>
-                </ul>
-                <div class="tech-pills">
-                  <span>Laravel 12</span><span>PHP 8.2</span><span>MySQL</span><span>Blade</span><span>jQuery</span><span>AJAX</span><span>Swiper 11</span><span>Vite</span><span>PHPUnit</span>
-                </div>
-              </div>
-            </article>
-
-            <!-- Project 7: Local Expert -->
+            <!-- Project 6: Local Expert -->
             <article class="project-card project-compact reveal" data-categories="flutter">
               <div class="project-top">
                 <div class="tag-row">
