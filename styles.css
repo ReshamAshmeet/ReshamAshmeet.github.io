@@ -811,6 +811,12 @@ a:hover {
   margin: 0 0 22px;
 }
 
+.project-gallery--mobile .gallery-trigger img {
+  aspect-ratio: 9 / 15;
+  object-fit: contain;
+  background: #0c192c;
+}
+
 .gallery-item {
   margin: 0;
   border-radius: 12px;

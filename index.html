@@ -162,7 +162,7 @@
                 <span>Production Experience</span>
               </div>
               <div class="hl-stat">
-                <strong>7</strong>
+                <strong>8</strong>
                 <span>Featured Case Studies</span>
               </div>
               <div class="hl-stat">
@@ -277,7 +277,7 @@
             <h2>Selected Project Case Studies</h2>
           </div>
           <div class="filter-group" role="tablist" aria-label="Filter projects by technology">
-            <button class="filter-btn active" data-filter="all" role="tab" aria-selected="true">All Projects (7)</button>
+            <button class="filter-btn active" data-filter="all" role="tab" aria-selected="true">All Projects (8)</button>
             <button class="filter-btn" data-filter="live" role="tab" aria-selected="false">Live Showcases</button>
             <button class="filter-btn" data-filter="laravel" role="tab" aria-selected="false">Laravel &amp; SaaS</button>
             <button class="filter-btn" data-filter="flutter" role="tab" aria-selected="false">Flutter &amp; Mobile</button>
@@ -339,40 +339,37 @@
             </div>
           </article>
 
-          <!-- Featured Project 2: GymBilling -->
-          <article class="project-card project-featured reveal" data-categories="laravel flutter live">
+          <!-- Featured Project 2: GymBilling (Web SaaS) -->
+          <article class="project-card project-featured reveal" data-categories="laravel live">
             <div class="project-top">
               <div class="tag-row">
-                <span class="project-tag">Gym Management SaaS &bull; Laravel + Flutter</span>
+                <span class="project-tag">Gym Management SaaS &bull; Web Platform (Laravel)</span>
                 <a class="status-badge status-link" href="https://gymbilling.in/" target="_blank" rel="noopener noreferrer">
                   https://gymbilling.in/ &#8599;
                 </a>
-                <a class="status-badge status-active" href="https://play.google.com/store/apps/details?id=in.gymbilling.app" target="_blank" rel="noopener noreferrer">
-                  Google Play: GymBilling App &#8599;
-                </a>
               </div>
-              <h3>GymBilling</h3>
+              <h3>GymBilling &mdash; Web SaaS Platform</h3>
               <p class="project-desc">
-                A gym management and billing platform helping gym operators manage members, flexible subscription plans, automated billing &amp; invoices, QR attendance tracking, expenses, staff roles, and member communications across web and Android mobile experiences.
+                A Laravel-based gym management and billing SaaS web platform helping gym operators manage members, flexible subscription plans, automated billing &amp; invoices, QR attendance tracking, expenses, staff roles, and member communications.
               </p>
             </div>
             <div class="project-gallery">
               <figure class="gallery-item">
-                <button type="button" class="gallery-trigger" data-full="images/gymbilling-hero.png" data-caption="GymBilling — Platform &amp; Member App">
+                <button type="button" class="gallery-trigger" data-full="images/gymbilling-hero.png" data-caption="GymBilling Web — Platform &amp; Member QR Overview">
                   <img src="images/gymbilling-hero.png" alt="GymBilling platform hero and member QR app preview" loading="lazy" />
                   <span class="zoom-hint">Click to zoom</span>
                 </button>
-                <figcaption>Platform &amp; Member App</figcaption>
+                <figcaption>Platform &amp; Member Overview</figcaption>
               </figure>
               <figure class="gallery-item">
-                <button type="button" class="gallery-trigger" data-full="images/gymbilling-playstore.png" data-caption="GymBilling — Google Play Store Flutter App (in.gymbilling.app)">
-                  <img src="images/gymbilling-playstore.png" alt="GymBilling Flutter mobile app listing and app screens on Google Play Store" loading="lazy" />
+                <button type="button" class="gallery-trigger" data-full="images/gymbilling-features.png" data-caption="GymBilling Web — Core SaaS Modules">
+                  <img src="images/gymbilling-features.png" alt="GymBilling core modules: member management, billing, and membership plans" loading="lazy" />
                   <span class="zoom-hint">Click to zoom</span>
                 </button>
-                <figcaption>Google Play Flutter App</figcaption>
+                <figcaption>Core SaaS Modules</figcaption>
               </figure>
               <figure class="gallery-item">
-                <button type="button" class="gallery-trigger" data-full="images/gymbilling-pricing.png" data-caption="GymBilling — Subscription Plans &amp; Billing">
+                <button type="button" class="gallery-trigger" data-full="images/gymbilling-pricing.png" data-caption="GymBilling Web — Subscription Plans &amp; Billing">
                   <img src="images/gymbilling-pricing.png" alt="GymBilling multi-duration subscription plans and pricing" loading="lazy" />
                   <span class="zoom-hint">Click to zoom</span>
                 </button>
@@ -380,19 +377,73 @@
               </figure>
             </div>
             <div class="project-body">
-              <h4>Scope &amp; Contributions</h4>
+              <h4>Scope &amp; Contributions (Web &amp; APIs)</h4>
               <ul>
                 <li>Laravel-based web application, Bootstrap 5 / Vite UI, Google OAuth login, and backend workflows for gym operations.</li>
                 <li>Member management, multi-duration membership plans, renewals, automated billing &amp; UPI/cash invoices, expense tracking, and QR attendance modules.</li>
-                <li>Payment integration workflows, including Razorpay-related functionality.</li>
-                <li>WhatsApp, email, push notification, and SMS reminder capabilities.</li>
-                <li>Built and published the <strong>Flutter Android mobile app</strong> (<a href="https://play.google.com/store/apps/details?id=in.gymbilling.app" target="_blank" rel="noopener noreferrer"><code>in.gymbilling.app</code> on Google Play</a>) connected to Laravel REST APIs.</li>
+                <li>Payment integration workflows, including Razorpay-related functionality, plus WhatsApp, email, push notification, and SMS reminder capabilities.</li>
+                <li>REST API backend powering the published GymBilling Flutter Android application.</li>
               </ul>
               <div class="project-demonstrates">
-                <strong>What this demonstrates:</strong> End-to-end SaaS product development across web, mobile, payments, and operational business logic.
+                <strong>What this demonstrates:</strong> End-to-end SaaS web product engineering, subscription billing, payment integrations, and API-driven architecture.
               </div>
               <div class="tech-pills">
-                <span>Laravel</span><span>PHP</span><span>MySQL</span><span>Flutter</span><span>Dart</span><span>Bootstrap 5</span><span>REST APIs</span><span>Razorpay</span><span>Firebase</span>
+                <span>Laravel</span><span>PHP</span><span>MySQL</span><span>Bootstrap 5</span><span>REST APIs</span><span>Razorpay</span><span>Firebase</span>
+              </div>
+            </div>
+          </article>
+
+          <!-- Featured Project 3: GymBilling Mobile App (Flutter) -->
+          <article class="project-card project-featured reveal" data-categories="flutter live">
+            <div class="project-top">
+              <div class="tag-row">
+                <span class="project-tag">Mobile App &bull; Flutter &amp; Dart (Google Play Live)</span>
+                <span class="status-badge status-active">Published on Play Store</span>
+                <a class="status-badge status-link" href="https://play.google.com/store/apps/details?id=in.gymbilling.app" target="_blank" rel="noopener noreferrer">
+                  https://play.google.com/store/apps/details?id=in.gymbilling.app &#8599;
+                </a>
+              </div>
+              <h3>GymBilling Mobile App &mdash; Flutter</h3>
+              <p class="project-desc">
+                Published Android companion application built with <strong>Flutter &amp; Dart</strong> for gym owners and fitness centers, delivering real-time membership tracking, payment collection, attendance punch-in, workout/diet assignment, and instant WhatsApp &amp; PDF receipt sharing from mobile.
+              </p>
+            </div>
+            <div class="project-gallery project-gallery--mobile">
+              <figure class="gallery-item">
+                <button type="button" class="gallery-trigger" data-full="images/gymbilling-app-onboarding.png" data-caption="GymBilling Flutter App — Onboarding &amp; Feature Hub">
+                  <img src="images/gymbilling-app-onboarding.png" alt="GymBilling Flutter app onboarding screen" loading="lazy" />
+                  <span class="zoom-hint">Click to zoom</span>
+                </button>
+                <figcaption>Onboarding &amp; Feature Hub</figcaption>
+              </figure>
+              <figure class="gallery-item">
+                <button type="button" class="gallery-trigger" data-full="images/gymbilling-app-dashboard.png" data-caption="GymBilling Flutter App — Owner Dashboard &amp; Today Summary">
+                  <img src="images/gymbilling-app-dashboard.png" alt="GymBilling Flutter app owner dashboard showing member stats and daily summary" loading="lazy" />
+                  <span class="zoom-hint">Click to zoom</span>
+                </button>
+                <figcaption>Owner Dashboard &amp; Insights</figcaption>
+              </figure>
+              <figure class="gallery-item">
+                <button type="button" class="gallery-trigger" data-full="images/gymbilling-app-members.png" data-caption="GymBilling Flutter App — Members Directory, Renewals &amp; WhatsApp/PDF">
+                  <img src="images/gymbilling-app-members.png" alt="GymBilling Flutter app members directory with payment, punch-in, workout, diet, WhatsApp, and PDF actions" loading="lazy" />
+                  <span class="zoom-hint">Click to zoom</span>
+                </button>
+                <figcaption>Members, Plans &amp; Quick Actions</figcaption>
+              </figure>
+            </div>
+            <div class="project-body">
+              <h4>Mobile Scope &amp; Features</h4>
+              <ul>
+                <li><strong>Dashboard &amp; Insights:</strong> Live member overview (Total, Active, Expired, Due), Today Summary, Expires Today alerts, and monthly insights.</li>
+                <li><strong>Member Management &amp; Filtering:</strong> Search by name/phone/ID with status filter chips (All, Active, Expiring Soon, Expired) and quick-action cards.</li>
+                <li><strong>Operations on Mobile:</strong> One-tap Payment recording, Punch-In attendance, Plan Renewal, Workout &amp; Diet plan sharing, WhatsApp messaging, and PDF receipt sharing.</li>
+                <li><strong>Auth &amp; Cloud Sync:</strong> Email/Google sign-in, guest exploration flow, Firebase Cloud Messaging push alerts, and live sync with Laravel REST APIs.</li>
+              </ul>
+              <div class="project-demonstrates">
+                <strong>What this demonstrates:</strong> Production Flutter mobile engineering, REST API integration, state/filter management, and full Google Play Store app release lifecycle (<code>in.gymbilling.app</code>).
+              </div>
+              <div class="tech-pills">
+                <span>Flutter</span><span>Dart</span><span>REST APIs</span><span>Google Play</span><span>Firebase FCM</span><span>Google Sign-In</span><span>PDF &amp; WhatsApp</span>
               </div>
             </div>
           </article>
