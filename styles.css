@@ -738,6 +738,18 @@ a:hover {
   display: none;
 }
 
+.project-flagship {
+  border: 1.5px solid var(--teal-500);
+  box-shadow: 0 18px 44px rgba(22, 128, 100, 0.14);
+  background: linear-gradient(180deg, #f4fcf9 0%, #ffffff 110px);
+}
+
+.status-flagship {
+  background: linear-gradient(135deg, var(--navy-900), var(--teal-700));
+  color: #ffffff;
+  border-color: var(--teal-600);
+}
+
 .tag-row {
   display: flex;
   flex-wrap: wrap;
